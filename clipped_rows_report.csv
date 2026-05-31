@@ -1,0 +1,100 @@
+csv_row,status,Institute,Academic Program Name,Quota,Gender,Opening Rank,Closing Rank
+23,repaired,Indian Institute of Technology Bombay,"BS in Mathematics (4 Years, Bachelor of Science)",AI,Female-only (including Supernumerary),3432,3432
+176,UNRESOLVED,Indian Institute of Technology,"Mining Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,7342,9669
+197,repaired,Indian Institute of Technology Hyderabad,"Electrical Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),3584,4249
+206,repaired,Indian Institute of Technology Hyderabad,"Materials Science and Metallurgical Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,5789,7438
+216,repaired,Indian Institute of Technology Jodhpur,"Chemical Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,8543,10271
+257,repaired,Indian Institute of Technology Kanpur,"Mechanical Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),5199,6951
+277,repaired,Indian Institute of Technology Madras,"Computational Engineering and Mechanics (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),3825,4402
+306,repaired,Indian Institute of Technology Gandhinagar,"Integrated Circuit Design & Technology (4 Years, Bachelor of Technology)",AI,Gender-Neutral,2295,4331
+315,UNRESOLVED,Indian Institute of Technology Patna,"B. Tech in CE. - M. Tech. in Engineering (5 Years, B.Tech. + M.Tech./MS (Dual Degree))",AI,Female-only (including Supernumerary),22945,22945
+328,UNRESOLVED,Indian Institute of Technology Patna,"B.Tech (Artificial Intelligence and Data Science) - MBA in Digital Business Management (IIM Bodh Gaya) (5 Years, Bachelor of MBA (Dual Degree))",AI,Gender-Neutral,4406,4679
+333,repaired,Indian Institute of Technology Patna,"B.Tech (Computer Science and Engineering) - MBA in Digital Business Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",AI,Gender-Neutral,4297,4297
+338,repaired,Indian Institute of Technology Patna,"B.Tech (Electronics and Communication Engineering) - MBA in Hospital and Healthcare Management (IIM Bodh Gaya) (5 Years, Bachelor of Technology and MBA (Dual Degree))",AI,Female-only (including Supernumerary),19533,19533
+360,repaired,Indian Institute of Technology Patna,"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,4716,5673
+380,repaired,Indian Institute of Technology Roorkee,"Computer Science and Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,271,535
+389,repaired,Indian Institute of Technology Roorkee,"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),3077,4563
+407,repaired,Indian Institute of Technology Roorkee,"Production and Industrial Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),9628,10896
+415,repaired,Indian Institute of Technology (ISM) Dhanbad,"Chemical Science (5 Years, Integrated Bachelor of Science-Master of Science)",AI,Female-only (including Supernumerary),24171,25310
+425,repaired,Indian Institute of Technology (ISM) Dhanbad,"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),6704,12175
+435,repaired,Indian Institute of Technology (ISM) Dhanbad,"Mineral and Metallurgical Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),21193,22389
+474,repaired,Indian Institute of Technology (BHU) Varanasi,"Chemical Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,4579,7435
+514,repaired,Indian Institute of Technology Guwahati,"Electronics and Electrical Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,1727,2064
+554,repaired,Indian Institute of Technology Palakkad,"Mechanical Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,8596,11216
+575,repaired,Indian Institute of Technology Jammu,"Electrical Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),16113,16793
+585,UNRESOLVED,Indian Institute of Technology,"Chemical and Biochemical Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),21394,21611
+603,repaired,"Dr. B R Ambedkar National Institute of Technology, Jalandhar","Bio Technology (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),53084,53648
+613,repaired,"Dr. B R Ambedkar National Institute of Technology, Jalandhar","Civil Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),42935,46913
+623,repaired,"Dr. B R Ambedkar National Institute of Technology, Jalandhar","Electrical Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),26666,26765
+642,repaired,"Dr. B R Ambedkar National Institute of Technology, Jalandhar","Instrumentation and Control Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,28502,38495
+673,repaired,Malaviya National Institute of Technology Jaipur,"Computer Science and Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,2937,5629
+699,repaired,Maulana Azad National Institute of Technology Bhopal,"B. Tech. and M. Tech. in Engineering and Computational Mechanics (Dual Degree) (5 Years, Bachelor and Master of Technology (Dual Degree))",OS,Gender-Neutral,17476,20056
+890,repaired,National Institute of Technology Delhi,"Computer Science and Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),4930,12218
+909,repaired,National Institute of Technology Durgapur,"B.Tech in Mathematics and Computing (4 Years, Bachelor of Technology)",OS,Gender-Neutral,9456,10872
+940,repaired,National Institute of Technology Durgapur,"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,5577,14676
+949,repaired,National Institute of Technology Durgapur,"Metallurgical and Materials Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),41592,48925
+960,repaired,National Institute of Technology Goa,"Computer Science and Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,15961,16198
+969,repaired,National Institute of Technology Goa,"Electronics and Communication Engineering (4 Years, Bachelor of Technology)",GO,Gender-Neutral,33056,45337
+978,repaired,National Institute of Technology Goa,"Mechanical Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),33593,33593
+1014,repaired,National Institute of Technology Hamirpur,"Engineering Physics (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),42279,43450
+1024,repaired,National Institute of Technology Hamirpur,"Mechanical Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),75321,11771
+1034,repaired,"National Institute of Technology Karnataka, Surathkal","Chemical Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),19132,20685
+1044,repaired,"National Institute of Technology Karnataka, Surathkal","Computer Science and Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),511,3567
+1053,repaired,"National Institute of Technology Karnataka, Surathkal","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",OS,Gender-Neutral,2019,3934
+1131,repaired,National Institute of Technology Patna,"Computer Science and Engineering with Specialization in Data Science (5 Years, Bachelor and Master of Technology (Dual Degree))",HS,Gender-Neutral,19181,21534
+1149,repaired,National Institute of Technology Patna,"Electronics and Communication Engineering with Specialization in Microelectronics and VLSI System Design (5 Years, Bachelor and Master of Technology (Dual Degree))",OS,Gender-Neutral,20624,21593
+1162,repaired,National Institute of Technology Patna,"Mathematics and Computing Technology (5 Years, Bachelor and Master of Technology (Dual Degree))",OS,Female-only (including Supernumerary),26020,26020
+1169,repaired,National Institute of Technology Patna,"Mechanical Engineering with Specialization in Manufacturing and Industrial Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",OS,Gender-Neutral,26264,35056
+1207,repaired,National Institute of Technology Raipur,"Chemical Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,42148,62746
+1255,repaired,National Institute of Technology Sikkim,"Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,251947,45858
+1355,repaired,"National Institute of Technology, Kurukshetra","Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",HS,Gender-Neutral,16112,16112
+1401,UNRESOLVED,"National Institute of Technology,","Computer Science and Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),37538,42334
+1461,repaired,"National Institute of Technology, Rourkela","Ceramic Engineering and M.Tech Industrial Ceramic (5 Years, Bachelor and Master of Technology (Dual Degree))",HS,Female-only (including Supernumerary),50253,50253
+1469,repaired,"National Institute of Technology, Rourkela","Chemical Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",OS,Gender-Neutral,14550,16985
+1489,repaired,"National Institute of Technology, Rourkela","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",OS,Gender-Neutral,4524,5109
+1498,repaired,"National Institute of Technology, Rourkela","Food Process Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),33994,33994
+1538,repaired,"National Institute of Technology, Silchar","Computer Science and Engineering (4 Years, Bachelor of Technology)",OS,Gender-Neutral,8010,11112
+1557,UNRESOLVED,"National Institute of Technology,","Chemical Engineering (4 Years, Bachelor of Technology)",JK,Female-only (including Supernumerary),129322,13330
+1645,repaired,"National Institute of Technology, Uttarakhand","Computer Science and Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,19599,28371
+1654,repaired,"National Institute of Technology, Uttarakhand","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),50766,50766
+1674,UNRESOLVED,"National Institute of Technology,","Chemistry (5 Years, Integrated Master of Science)",OS,Gender-Neutral,16916,26818
+1683,repaired,"National Institute of Technology, Warangal","Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),4227,4781
+1692,repaired,"National Institute of Technology, Warangal","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,2987,5654
+1699,repaired,"National Institute of Technology, Warangal","Electronics and Communication Engineering (VLSI Design and Technology) (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),8009,8009
+1740,repaired,"Sardar Vallabhbhai National Institute of Technology, Surat","Computer Science and Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,3654,7470
+1769,repaired,"Sardar Vallabhbhai National Institute of Technology, Surat","Mathematics and Computing (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),15747,15747
+1849,repaired,"Indian Institute of Engineering Science and Technology, Shibpur","Architecture (5 Years, Bachelor of Architecture)",HS,Female-only (including Supernumerary),494,494
+1859,repaired,"Indian Institute of Engineering Science and Technology, Shibpur","Computer Science and Engineering (4 Years, Bachelor of Technology)",OS,Female-only (including Supernumerary),21377,24192
+1909,repaired,"Indian Institute of Information Technology(IIIT) Kalyani, West Bengal","Computer Science and Engineering (Cyber Security) (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),38822,38822
+1935,repaired,"Indian Institute of Information Technology, Allahabad","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,5270,7228
+1947,repaired,"Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram","Computer Science and Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,7634,16711
+1968,repaired,"Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur","Smart Manufacturing (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),42902,55535
+1975,repaired,INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR,"Computer Science and Engineering with specialization in Quantum Technologies (4 Years, Bachelor of Technology)",AI,Gender-Neutral,32256,45341
+1981,repaired,Indian Institute of Information Technology Tiruchirappalli,"Computer Science and Engineering ( Artificial Intelligence & Data Science) (4 Years, Bachelor of Technology)",AI,Gender-Neutral,7602,18196
+1990,repaired,Indian Institute of Information Technology Lucknow,"Computer Science and Artificial Intelligence (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),11683,14171
+2007,repaired,"Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh","Electronics and Communication Engineering (5 Years, Bachelor and Master of Technology (Dual Degree))",AI,Gender-Neutral,33164,38868
+2013,repaired,"Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh","Mechanical Engineering with specialization in Design and Manufacturing (4 Years, Bachelor of Technology)",AI,Gender-Neutral,37917,45861
+2020,repaired,Indian Institute of Information Technology(IIIT) Kottayam,"Computer Science and Engineering with specialization in Cyber Security (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),21436,39535
+2035,repaired,Indian Institute of Information Technology (IIIT) Pune,"Computer Science and Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),11439,25825
+2044,repaired,Indian Institute of Information Technology Bhagalpur,"Mechatronics and Automation Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),48514,49478
+2070,repaired,"Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)","Artificial Intelligence (4 Years, Bachelor of Technology)",AI,Gender-Neutral,23976,35419
+2086,repaired,"Assam University, Silchar","Electronics and Communication Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,79517,92405
+2096,repaired,"Birla Institute of Technology, Mesra, Ranchi","Bio Technology (4 Years, Bachelor of Technology)",HS,Gender-Neutral,77686,84818
+2135,repaired,"Birla Institute of Technology, Mesra, Ranchi","Production and Industrial Engineering (4 Years, Bachelor of Technology)",AI,Female-only (including Supernumerary),51883,60268
+2144,UNRESOLVED,"Gurukula Kangri Vishwavidyalaya, Haridwar","Electronics and Communication Years, Bachelor of Technology)",AI,Gender-Neutral,50282,70431
+2152,UNRESOLVED,"School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur","Animation and VFX (4 Years, Bachelor of Technology)",AI,Gender-Neutral,38715,67147
+2165,UNRESOLVED,"National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)",Electronic Engineering (4 Technology),AI,Gender-Neutral,43687,50951
+2174,UNRESOLVED,Sant Longowal Institute of Engineering and Technology,"Artificial Intelligence and Years, Bachelor of Technology)",AI,Gender-Neutral,32828,53941
+2183,repaired,Sant Longowal Institute of Engineering and Technology,"Food Technology (4 Years, Bachelor of Technology)",AI,Gender-Neutral,65727,87172
+2193,UNRESOLVED,"Mizoram University, Aizawl","Electronics and Communication Years, Bachelor of Technology)",AI,Gender-Neutral,53616,67177
+2201,UNRESOLVED,"School of Engineering, Tezpur University, Napaam, Tezpur","Bachelor of Design (4 Years, Bachelor",AI,Gender-Neutral,75532,75532
+2212,repaired,School of Planning & Architecture: Vijayawada,"Architecture (5 Years, Bachelor of Architecture)",AI,Gender-Neutral,37,478
+2222,UNRESOLVED,"Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir","Robotics and AI (4 Years, Bachelor of Technology)",AI,Gender-Neutral,45791,58770
+2240,repaired,"Punjab Engineering College, Chandigarh","Computer Science Engineering (Data Science) (4 Years, B. Tech / B. Tech (Hons.))",OS,Gender-Neutral,11371,13689
+2249,repaired,"Punjab Engineering College, Chandigarh","Mechanical Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,35198,60057
+2258,repaired,"International Institute of Information Technology, Bhubaneswar","Computer Science and Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,8698,29537
+2286,repaired,"Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal","Civil and Environmental Engineering (4 Years, Bachelor of Technology)",HS,Female-only (including Supernumerary),194084,21314
+2293,repaired,"Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal","Electrical Engineering (4 Years, Bachelor of Technology)",HS,Gender-Neutral,119572,16436
+2326,repaired,"Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)","Computer Science and Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,40116,54972
+2363,repaired,"Birla Institute of Technology, Patna Off-Campus","Electrical and Electronics Engineering (4 Years, Bachelor of Technology)",AI,Gender-Neutral,28758,54458
+2388,repaired,"Gati Shakti Vishwavidyalaya, Vadodara","B.Tech in Mechanical Engineering ( Rail Engineering) (4 Years, Bachelor of Technology)",AI,Gender-Neutral,29925,60854
